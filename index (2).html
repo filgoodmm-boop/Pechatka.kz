@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pechatka — Типография и рекламное агентство</title>
+  <style>
+    :root {
+      --red: #e30613;
+      --black: #111;
+      --white: #fff;
+    }
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {font-family: 'Arial', sans-serif; color:var(--black); background:var(--white); line-height:1.6;}
+    header {background:var(--black); color:var(--white); padding:20px; display:flex; justify-content:space-between; align-items:center; position:sticky; top:0;}
+    header nav a {color:var(--white); margin:0 15px; text-decoration:none; font-weight:bold;}
+    .hero {height:100vh; background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('hero-bg.jpg') center/cover; display:flex; flex-direction:column; justify-content:center; align-items:center; color:var(--white); text-align:center; padding:20px;}
+    .hero h1 {font-size:3rem; margin-bottom:20px;}
+    .cta {background:var(--red); color:var(--white); padding:15px 30px; border-radius:5px; text-decoration:none; font-size:1.2rem; transition:0.3s;}
+    .cta:hover {background:#b8000f;}
+    section {padding:60px 20px; max-width:1200px; margin:auto;}
+    h2 {font-size:2rem; margin-bottom:20px; text-align:center;}
+    .services, .advantages {display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:20px;}
+    .card {background:#f9f9f9; padding:20px; border-radius:10px; text-align:center; transition:0.3s;}
+    .card:hover {transform:translateY(-5px); box-shadow:0 4px 10px rgba(0,0,0,0.1);}
+    footer {background:var(--black); color:var(--white); padding:40px; text-align:center;}
+    footer a {color:var(--red); margin:0 10px; text-decoration:none;}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Pechatka</div>
+  <nav>
+    <a href="#services">Услуги</a>
+    <a href="#portfolio">Портфолио</a>
+    <a href="#about">О нас</a>
+    <a href="#prices">Цены</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Рекламное агентство «Pechatka»</h1>
+  <p>Дизайн • Печать • Реклама • Брендинг</p>
+  <a class="cta" href="https://wa.me/77001234567">Написать в WhatsApp</a>
+</section>
+
+<section id="services">
+  <h2>Наши услуги</h2>
+  <div class="services">
+    <div class="card">Печать (А3/А4, визитки, баннеры)</div>
+    <div class="card">Наружная реклама и брендирование авто</div>
+    <div class="card">Дизайн и фирменный стиль</div>
+    <div class="card">Сувенирная продукция</div>
+    <div class="card">POS-материалы</div>
+  </div>
+</section>
+
+<section id="advantages">
+  <h2>Почему мы?</h2>
+  <div class="advantages">
+    <div class="card">Собственное оборудование</div>
+    <div class="card">Скорость выполнения</div>
+    <div class="card">Фирменный стиль</div>
+    <div class="card">Выгодные цены</div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <h2>Примеры работ</h2>
+  <p style="text-align:center;">Слайдер с проектами (баннеры, авто, визитки, роспись)</p>
+</section>
+
+<section id="about">
+  <h2>О компании</h2>
+  <p style="max-width:800px; margin:auto; text-align:center;">
+    «Pechatka» — рекламное агентство и типография в Щучинске. Мы создаём дизайн, печатаем продукцию, оформляем бренды и помогаем бизнесу выделяться.
+  </p>
+</section>
+
+<section id="prices">
+  <h2>Цены</h2>
+  <p style="text-align:center;">Здесь будет таблица и калькулятор стоимости</p>
+</section>
+
+<section id="contacts">
+  <h2>Контакты</h2>
+  <p style="text-align:center;">📞 +7 (700) 123-45-67 | ✉ info@pechatka.kz</p>
+  <p style="text-align:center;"><a class="cta" href="https://wa.me/77001234567">Написать в WhatsApp</a></p>
+</section>
+
+<footer>
+  <p>© 2025 Pechatka. Все права защищены.</p>
+  <p>
+    <a href="#">Instagram</a> | 
+    <a href="#">Facebook</a>
+  </p>
+</footer>
+
+</body>
+</html>
